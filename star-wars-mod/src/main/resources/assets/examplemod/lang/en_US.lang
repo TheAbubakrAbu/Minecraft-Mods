@@ -1,0 +1,13 @@
+item.examplemod_LightningHammer.name=Luke Skywalker's Lightsaber
+item.examplemod_Obisword.name=Obi Wans's Lightsaber
+item.examplemod_VaderSword.name=Darth Vader's Lightsaber
+item.examplemod_WinduSword.name=Mace Windu's Lightsaber
+item.examplemod_MaulSword.name=Darth Maul's Lightsaber
+item.examplemod_GrevousSword.name=Grievous's Lightsabers
+item.examplemod_KyloSword.name=Kylo Ren's Lightsaber
+item.examplemod_GuardianSword.name=Jedi Guardian's Lightsaber
+tile.examplemod_HotCoals.name=Blue Cyber Crystal ore
+tile.examplemod_ItemRedCyberCrystal.name=Red Cyber Crystal ore
+item.examplemod_ItemBlueCyberCrystal.name=Blue Cyber Crystal
+item.examplemod_RealRedCyberCrystal.name=Red Cyber Crystal
+entity.examplemod.EntityGelZombie.name=Darth Vader

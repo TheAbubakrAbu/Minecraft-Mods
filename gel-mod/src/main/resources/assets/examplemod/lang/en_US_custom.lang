@@ -1,0 +1,11 @@
+item.examplemod_Gel Pickaxe.name=Gel Pickaxe
+item.examplemod_Blapple.name=Blapple
+item.examplemod_The Sacred Mug.name=The Sacred Mug
+item.examplemod_Thor's Hammer.name=Thor's Hammer
+item.examplemod_Gel Sword.name=Gel Sword
+item.examplemod_Fire Sword.name=Fire Sword
+itemFireSword = new ItemFireSword
+item.examplemod_CustomHelm.name=Gel Helmet
+item.examplemod_CustomChest.name=Gel Chestplate
+item.examplemod_CustomLeggings.name=Gel Leggings
+item.examplemod_CustomBoots.name=Gel Boots
