@@ -75,6 +75,10 @@ The `src/` folders have no Gradle setup, so they don't build on their own. They'
 - **Star Wars IP and Inspiration:** The Walt Disney Company and Lucasfilm LTD.
 - **Decompiler:** [CFR](https://github.com/leibnitz27/cfr) by Lee Benfield.
 
+## License
+
+This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and distribute the code with proper attribution.
+
 ## Feedback
 
 I'd love to hear your thoughts! Feel free to open an issue or contact me directly.
