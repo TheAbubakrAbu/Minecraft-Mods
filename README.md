@@ -86,7 +86,7 @@ I'd love to hear your thoughts! Feel free to open an issue or contact me directl
 ## Contact
 
 For inquiries, reach out via:
-- **Email**: ammelmallah@icloud.com
+- **Email**: contact@abubakrelmallah.com
 - **Website**: [abubakrelmallah.com](https://abubakrelmallah.com/)
 - **LinkedIn**: [linkedin.com/abubakr](https://www.linkedin.com/in/abubakr-elmallah-416a0b273/)
 
