@@ -2,6 +2,8 @@
 
 **Minecraft Mods from iD Tech** is a collection of two **Minecraft Forge mods** written in **Java** that I made as a kid at **iD Tech** camps: a **Star Wars Mod** with lightsabers and a Darth Vader boss, and the **GEL Mod** with overpowered Gel gear, Thor's Hammer, a teleporter and a lot more. The instructors helped a lot with the code, so these are where I first saw Java rather than projects I wrote on my own.
 
+![Minecraft Forge 1.8 and 1.11.2](https://img.shields.io/badge/Minecraft%20Forge-1.8%20%C2%B7%201.11.2-3C8527) ![iD Tech, 2016 to 2017](https://img.shields.io/badge/iD%20Tech-2016%E2%80%932017-6E40C9) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) [![Latest release](https://img.shields.io/github/v/release/TheAbubakrAbu/Minecraft-Mods?color=0D96F6)](https://github.com/TheAbubakrAbu/Minecraft-Mods/releases/latest) [![License: MIT](https://img.shields.io/github/license/TheAbubakrAbu/Minecraft-Mods?color=97CA00)](LICENSE)
+
 The **Star Wars Mod** was probably made in **summer 2016**, though nothing in its files can confirm it. The **GEL Mod** was made the week of **July 31 to August 4, 2017**, which its texture files record down to the minute. My first solo projects came later, in **10th grade in Fall 2021**: [Star Wars: Order 66](https://scratch.mit.edu/projects/566525662/) and the [Star Wars Datapad](https://github.com/TheAbubakrAbu/Star-Wars-Datapad).
 
 | Mod | Minecraft | Made | What's in it |
